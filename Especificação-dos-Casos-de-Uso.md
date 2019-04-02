@@ -1,0 +1,87 @@
+
+## UC01 - Manter Prova
+### Breve Descrição
+Esta funcionalidade define as operações de CRUD relacionadas ao objeto da classe Exam (Prova). CRUD é a sigla em inglês para as quatro operações básicas para a manipulação de entidades no sistema que seriam: criar, atualizar, deletar e listar (Create Read Update Delete).
+### Ator principal
+* Professor
+## Fluxo de Eventos
+### Fluxo Básico
+[FB] Esse fluxo se inicia quando o professor pretende buscar uma prova no sistema.
+
+1. O professor solicita a busca da prova. [FA03]
+1. O professor define as características da prova a ser consultada. [FE01]
+1. O sistema recupera as provas com as características definidas pelo professor.
+1. O sistema exibe as provas para o professor. [FA01] [FA02]
+1. O fluxo se encerra.
+
+### Fluxos Alternativos
+[FA01] Esse Fluxo é iniciado quando o professor pretende alterar uma prova.
+
+1. O professor seleciona a prova dentre as provas que o sistema retornou. [FA04] [FA05]
+1. O professor define as novas características da prova.
+1. O sistema valida as alterações.[FE02] 
+1. O fluxo se encerra.
+
+[FA02] Esse Fluxo se inicia quando o professor pretende excluir uma prova.
+
+1. O professor seleciona a prova dentre as provas que o sistema retornou.
+1. O professor exclui a prova.
+1. O sistema valida as alterações. [FE02] 
+1. O fluxo se encerra.
+
+[FA03] Esse Fluxo se inicia quando o professor pretende incluir uma nova prova.
+
+1.  O professor solicita a inclusão de nova prova.
+1. O professor define as novas características da nova prova.
+1. O sistema valida as alterações.[FE02] 
+1. O fluxo retorna ao fluxo básico 5º passo.
+
+[FA04] Esse Fluxo se inicia quando o professor pretende incluir uma questão a uma prova.
+
+1. O professor solicita a inclusão de uma nova questão à prova.
+1. O fluxo básico do UC02 é executado
+1. O professor define as questões a serem incluídas na prova. [ME03]
+1. O sistema valida as alterações. [FE02]
+1. O fluxo retorna ao [FA01] 2º passo.
+
+[FA05] Esse Fluxo se inicia quando o professor pretende excluir uma questão de uma prova.
+
+1. O professor solicita a exclusão de uma questão da prova. [ME04]
+1. O professor define as questões a serem excluídas da prova. 
+1. O sistema valida as alterações. [FE02]
+1. O fluxo retorna ao [FA01] 2º passo.
+### Fluxo de Exceção
+
+[FE01] Validação de consulta.
+
+No passo 2 do fluxo básico o professor preenche algum dos campos de prova de maneira inválida ou não preencher campo algum. O sistema exibe uma mensagem de erro e retorna ao passo 2. [ME01]
+
+[FE02] Validação de Nome.
+
+No passo 3 dos fluxos alternativos, o professor preenche o campo de nome de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3. [ME01] [ME02]
+
+
+## Condições Prévias
+### Autenticação de usuário
+
+[FB][FA01][FA02][FA03][FA04][FA05] Estar conectado no sistema como professor.
+
+## Condições Posteriores
+
+Ao final do caso de uso:
+
+[FA01] Uma prova existente será alterada no sistema.
+
+[FA02] Uma prova existente será deletada do sistema.
+
+[FA03] Uma nova prova será criada no sistema.
+
+
+## Mensagens
+[ME01] - Campo não pode estar vazio.
+
+[ME02] - Campo nome deve possuir de 3 a 255 caracteres.
+
+[ME03] - Deve-se selecionar ao menos uma questão.
+
+[ME04] - Não há questões na prova específica.
