@@ -1,1 +1,0 @@
-<img src="https://raw.githubusercontent.com/wiki/IsCoolTech/tis3/img/iscool.jpg" width="100">
