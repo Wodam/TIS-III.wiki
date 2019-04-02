@@ -1,3 +1,13 @@
+## **Índice**
+1. ### [Primeiro Brainstorming](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#ata-primeiro-brainstorming)
+   1. [Participantes](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#participantes)
+   1. [Atualizações](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#atualiza%C3%A7%C3%B5es)
+   1. [Pauta](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#pauta)
+   1. [Observações](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#observa%C3%A7%C3%B5es)
+
+***
+
+<br></br>
 # Ata: “Primeiro Brainstorming”
 
 Segunda, 11/02/2019
