@@ -13,7 +13,7 @@
 
 * **Casos de uso**
   * Diagrama de casos de uso
-  * Especificação dos casos de uso
+  * [Especificação dos casos de uso](https://github.com/IsCoolTech/tis3/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
 * **Scrum**
   * Backlog do produto
