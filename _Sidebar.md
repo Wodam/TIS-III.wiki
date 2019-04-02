@@ -6,7 +6,7 @@
 
 * **Pré-Rastreabilidade**
   * [Brainstorms](https://github.com/IsCoolTech/tis3/wiki/Brainstorm)
-  * Entrevistas
+  * [Entrevistas](https://github.com/IsCoolTech/tis3/wiki/Entrevistas)
 
 * **Pós-Rastreabilidade**
   * Matriz - Backward-from
