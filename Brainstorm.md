@@ -1,4 +1,5 @@
 # Ata: “Primeiro Brainstorming”
+
 Segunda, 11/02/2019
 
 **Início: - | Fim: -**
@@ -64,10 +65,11 @@ _Brainstorming_
 * **Adesão**
   * Para ser feito toda a elaboração e correção através do sistema, este precisa muito simples e intuitivo.
 
-
+<br/><br/>
 ***
 
 # Ata: “Atividade - Engenharia de Requisitos”
+
 Sábado, 16/02/2019
 
 **Início:** 10:00 **| Fim:** 11:10
