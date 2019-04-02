@@ -64,6 +64,9 @@ _Brainstorming_
 * **Adesão**
   * Para ser feito toda a elaboração e correção através do sistema, este precisa muito simples e intuitivo.
 
+
+***
+
 # Ata: “Atividade - Engenharia de Requisitos”
 Sábado, 16/02/2019
 
@@ -76,32 +79,32 @@ Sábado, 16/02/2019
 _Atividade_
 1. Realizar a metodologia de Brainstorming sobre o tema do TIS 3 do grupo para levantar algumas funcionalidades do projeto;
 2. Priorizar as funcionalidades. 
-Brainstorming
-Criar provas;
-Escolher o tipo da prova a ser criada (monodisciplinar, multidisciplinar, simulados e etc.);
-Se for do tipo Provão, escolher as disciplinas da mesma e os seus respectivos professores (e-mails ou usuários já cadastrados);
-Após concluir a construção da prova, enviar automaticamente um e-mail notificando os professores;
-Cadastrar as questões;
-Gerar X versões de provas, onde será embaralhado as questões;
-Correção de gabaritos automaticamente;
-Retornar os resultados da prova de cada aluno;
-Identificador de alunos para gerar uma prova por aluno;
-Atribuir habilidades por questões;
-Permitir a personalização da prova (cabeçalho, rodapé e etc.);
-Banco de questões;
-Poder gerar uma prova através do banco de questões;
-Controle de login;
-Histórico das provas dadas e o resultado das mesmas (notas dos alunos);
-Poder fazer a filtragem do histórico, através de habilidades, data, disciplina e etc.;
-Controle de frequência dos alunos automatizado;
-Expandir para avaliações em geral;
-Boletim eletrônico.
-Priorização
-Criar Provas;
-Correção automatizada das Provas;
-Versionamento de Provas;
-Banco de questões;
-Notas das Provas (por aluno e disciplina).
+### **Brainstorming**
+* Criar provas;
+* Escolher o tipo da prova a ser criada (monodisciplinar, multidisciplinar, simulados e etc.);
+* Se for do tipo Provão, escolher as disciplinas da mesma e os seus respectivos professores (e-mails ou usuários já cadastrados);
+* Após concluir a construção da prova, enviar automaticamente um e-mail notificando os professores;
+* Cadastrar as questões;
+* Gerar X versões de provas, onde será embaralhado as questões;
+* Correção de gabaritos automaticamente;
+* Retornar os resultados da prova de cada aluno;
+* Identificador de alunos para gerar uma prova por aluno;
+* Atribuir habilidades por questões;
+* Permitir a personalização da prova (cabeçalho, rodapé e etc.);
+* Banco de questões;
+* Poder gerar uma prova através do banco de questões;
+* Controle de login;
+* Histórico das provas dadas e o resultado das mesmas (notas dos alunos);
+* Poder fazer a filtragem do histórico, através de habilidades, data, disciplina e etc.;
+* Controle de frequência dos alunos automatizado;
+* Expandir para avaliações em geral;
+* Boletim eletrônico.
+### **Priorização**
+1. Criar Provas;
+2. Correção automatizada das Provas;
+3. Versionamento de Provas;
+4. Banco de questões;
+5. Notas das Provas (por aluno e disciplina).
 
 
 
