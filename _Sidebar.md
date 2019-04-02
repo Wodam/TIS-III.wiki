@@ -1,3 +1,31 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/IsCoolTech/tis3/img/wodanlogo.jpg" width="300">
 </p>
+
+### **Requisitos**
+
+* **Pré-Rastreabilidade**
+  * Brainstorm
+  * Entrevistas
+
+* **Pós-Rastreabilidade**
+  * Matriz - Backward-from
+
+* **Casos de uso**
+  * Diagrama de casos de uso
+  * Especificação dos casos de uso
+
+* **Scrum**
+  * Backlog do produto
+
+### **Ambiente de Desenvolvimento**
+
+* **Banco de dados**
+  * MER
+  * DER
+  * Dicionário de dados
+
+* **DevOps**
+  * Instalação Node.JS
+  * MySQL com Docker
+  * CI/CD com Heroku
