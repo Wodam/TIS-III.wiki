@@ -5,6 +5,11 @@
    1. [Pauta](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#pauta)
    1. [Observações](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#observa%C3%A7%C3%B5es)
 
+1. ### [Segundo Brainstorming](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#ata-atividade---engenharia-de-requisitos)
+   1. [Pauta](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#pauta-1)
+   1. [Brainstorming](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#brainstorming)
+   1. [Priorização](https://github.com/IsCoolTech/tis3/wiki/Brainstorm#prioriza%C3%A7%C3%A3o)
+
 ***
 
 <br></br>
