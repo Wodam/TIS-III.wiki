@@ -5,7 +5,7 @@
 ### **Requisitos**
 
 * **Pré-Rastreabilidade**
-  * Brainstorm
+  * [Brainstorms](https://github.com/IsCoolTech/tis3/wiki/Brainstorm)
   * Entrevistas
 
 * **Pós-Rastreabilidade**
