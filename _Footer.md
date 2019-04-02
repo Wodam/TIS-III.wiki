@@ -1,1 +1,1 @@
-<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/IsCoolTech/tis3/img/iscool.jpg" width="300"></div>
+<img src="https://raw.githubusercontent.com/wiki/IsCoolTech/tis3/img/iscool.jpg" width="100">
