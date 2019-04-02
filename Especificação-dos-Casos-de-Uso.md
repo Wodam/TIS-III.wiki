@@ -85,3 +85,82 @@ Ao final do caso de uso:
 [ME03] - Deve-se selecionar ao menos uma questão.
 
 [ME04] - Não há questões na prova específica.
+
+<br></br>
+
+***
+
+## UC02 - Manter Questões
+### Breve Descrição
+Esta funcionalidade define as operações de CRUD relacionadas ao objeto da classe Question  (Questão). CRUD é a sigla em inglês para as quatro operações básicas para a manipulação de entidades no sistema que seriam: criar, atualizar, deletar e listar (Create Read Update Delete).
+### Ator principal
+* Professor
+## Fluxo de Eventos
+### Fluxo Básico
+[FB] Esse fluxo se inicia quando o professor pretende consultar uma questão no sistema.
+
+1-O professor solicita a busca da questão. [FA03]
+2-O professor define as características da questão a ser consultada. [FE01]
+3-O sistema recupera as questões com as características definidas pelo professor.
+4-O sistema exibe as questões recuperadas para o professor. [FA01] [FA02]
+5-O fluxo se encerra.
+### Fluxos Alternativos
+[FA01] Esse Fluxo é iniciado quando o professor solicita a alteração de uma questão. 
+
+1. O professor seleciona a questão entre as que foram retornadas após a consulta.
+1. O professor define as novas características da questão. 
+1. O sistema valida as alterações.[FE02] 
+1. O fluxo se encerra.
+
+[FA02] Esse Fluxo se inicia quando o professor pretende excluir uma questão.
+
+1. O professor seleciona a questão entre as retornadas pelo sistema após a consulta.
+1. O professor solicita a exclusão da questão.
+1. O sistema valida as alterações. [FE02] 
+1. O fluxo se encerra.
+
+[FA03] Esse Fluxo se inicia quando o professor pretende incluir uma nova questão.
+
+1. O professor solicita a inclusão de nova prova.
+1. O professor define as características da nova questão.
+1. O sistema valida as alterações.[FE03] 
+1. O fluxo se encerra. 
+
+### Fluxo de Exceção
+
+[FE01] Validação de consulta.
+
+No passo 2 do fluxo básico o professor informa dados inválidos ou insuficientes para a consulta. O sistema exibe uma mensagem de erro e retorna ao passo 2. [ME01]
+
+[FE02] Validação da exclusão
+
+No passo 3 em [FA02], o professor solicita a exclusão de uma questão que já foi utilizada para compor uma prova. O sistema exibe uma mensagem solicitando a confirmação para excluí-la. [ME02]. Caso o professor confirme a exclusão, o fluxo é encerrado. Caso contrário, é acionado o passo 3 em [FB].    
+
+[FE03] Validação da inclusão
+
+No passo 3 em [FA03], o professor informa dados inválidos ou insuficientes para inclusão da questão. É exibida uma mensagem de erro e o fluxo retorna no passo 2. [ME03]  
+
+## Condições Prévias
+### Autenticação de usuário
+[FB][FA01][FA02][FA03] Estar conectado no sistema  autenticado como professor.
+
+### Entrar no fluxo básico
+[FA01][FA02][FA03] Passar pelo primeiro passo do fluxo básico.
+
+## Condições Posteriores
+Ao final do caso de uso:
+
+[FB] Questões que atendem aos critérios de consulta serão mostradas pelo sistema. 
+
+[FA01] Uma questão existente será alterada no sistema.
+
+[FA02] Uma questão existente será deletada do sistema.
+
+[FA03] Uma nova questão será criada no sistema.
+
+## Mensagens
+[ME01] - Campo não pode estar vazio.
+
+[ME02] - Esta questão está relacionada às provas <provas>. Após a exclusão, ela será anulada e o resultado das provas será modificado. Deseja excluí-la mesmo assim ? 
+
+[ME03] É necessário informar o enunciado e 5 alternativas para a questão. Preencha estes campos antes de prosseguir. 
