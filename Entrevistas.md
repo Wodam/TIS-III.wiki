@@ -1,5 +1,6 @@
 # **Ata: Entrevista - Planejamento do Projeto**
 Terça-feira, 19/02/2019
+
 Início: 20:00 | Fim: 21:30
 ─
 ### Participantes
@@ -43,11 +44,17 @@ Focar na solução de problemas em escolas públicas as quais, por motivos de ba
    1. Ser responsivo para não haver a necessidade de desenvolver um aplicativo logo no começo do projeto;
 ### **Marcos**
    1. Desenvolvimento Inicial
-Desenvolver e testar o projeto dentro de um ambiente mais controlado e de maior aceitação à erros. Em uma escola estadual, como o EE Ari da Franca por exemplo, possuem 16 turmas com, no mínimo, 40 alunos cada, e isto somente no turno da manhã. A distribuição de provas não pode dar errado de forma alguma, senão a credibilidade , que sustenta a possibilidade do sistema ser implementado para toda a escola (e outras), cairá consideravelmente, dificultando o marco II e o marco III.
-   1. Comercialização
-Ceder o serviço de forma gratuita às instituições públicas, se tornar conhecido e influente nesse meio e cobrar para instituições privadas e empresas.
-   1. Distribuição
-Plataforma Web.
+
+      Desenvolver e testar o projeto dentro de um ambiente mais controlado e de maior aceitação à erros. Em uma escola estadual, como o EE Ari da Franca por exemplo, possuem 16 turmas com, no mínimo, 40 alunos cada, e isto somente no turno da manhã. A distribuição de provas não pode dar errado de forma alguma, senão a credibilidade, que sustenta a possibilidade do sistema ser implementado para toda a escola (e outras), cairá consideravelmente, dificultando o marco II e o marco III.
+
+   2. Comercialização
+
+      Ceder o serviço de forma gratuita às instituições públicas, se tornar conhecido e influente nesse meio e cobrar para instituições privadas e empresas.
+
+   3. Distribuição
+
+      Plataforma Web.
+
 <br></br>
 
 ***
