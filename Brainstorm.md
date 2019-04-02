@@ -1,5 +1,5 @@
 # Ata: “Primeiro Brainstorming”
-Domingo, 11/02/2019
+Segunda, 11/02/2019
 
 **Início: - | Fim: -**
 
