@@ -1,3 +1,56 @@
+# **Ata: Entrevista - Planejamento do Projeto**
+Terça-feira, 19/02/2019
+Início: 20:00 | Fim: 21:30
+─
+### Participantes
+* Bruno Marini, Fornecedor
+* Alexandre Marini, Representante dos Professores
+### Visão geral
+Focar na solução de problemas em escolas públicas as quais, por motivos de baixa verba, ainda não possuem o melhor desenvolvimento e integração tecnológica nos seus processos pedagógicos e gerenciais, sejam estes dentro da sala de aula ou entre o corpo docente; além de instituições privadas. 
+### Objetivos
+1. Facilitar ao professor o processo de criação, distribuição e correção das suas avaliações, sejam estes trabalhos, provas, simulados, deveres de casa ou entre outros;
+2. Facilitar ao professor o processo de correção e distribuição de notas das suas avaliações;
+3. Enriquecer o diagnóstico do professor de desempenho, melhorias e dificuldades dos alunos através da categorização de questões e avaliações;
+4. Acessibilizar e expandir o acesso ao boletim do aluno de forma digital;
+5. Integrar os professores de forma que possam trabalhar juntos na elaboração de questões, exercícios, trabalhos e provas de conteúdos multidisciplinares;
+6. Solucionar o problema da cola generalizada que ocorre ao distribuir uma mesma prova para mais de 1.000 alunos, isto, através do versionamento de provas por embaralhamento das questões.
+### Soluções, Funcionalidades e Detalhamentos
+1. **Banco de Questões**
+   1. Filtros de pesquisa por habilidade, professor/autor, nível de conhecimento escolar, data de criação e entre outros;
+   2. Rascunhos, publicação e venda das questões;
+   3. Categorizar por habilidades tratadas pela questão, como “interpretação de texto”, “fração” e entre outros;
+   4. Elaboração conjunta das questões entre diferentes professores;
+   5. Requisitar a opinião de outros professores sobre a questão;
+   6. Registrar as referências bibliográficas utilizadas;
+   7. Tipificar como aberta, fechada, verdadeiro/falso, soma de pontos e entre outros;
+   8. Colocar imagens;
+   9. Ser um editor rico, pois o usuário que desejar realizar questões mais elaboradas, continuará a usar o Word e desenvolver tudo por ali;
+   10. Poder criar as questões no momento da elaboração de uma prova ou separadamente, mas ambas cadastradas no banco de questões.
+1. **Provas**
+   1. Poder gerar uma prova através do banco de questões;
+   1. Criar provas de tipo monodisciplinar, multidisciplinar, simulados conhecidos e entre outros;
+   1. Histórico das provas dadas e os seus resultados (desempenho dos alunos);
+   1. Versionamento das provas por embaralhamento das questões;
+   1. Ser possível personalizar cabeçalhos e rodapés, por causa da identidade da escola;
+   1. Atribuir parâmetros e informações como bimestre, data, disciplina e entre outros;
+1. **Correção Automatizada**
+   1. Ser plug-and-play, de modo que facilite a correção ao professor encarregado da prova, e por tanto, não ter que passar por um intermediador para entrar no sistema;
+   1. Retornar o resultado da prova corrigida por alguns segundos;
+   1. Ao final, mostrar uma tabela e gráficos com informações ricas envolvendo habilidades que se saíram melhor e pior;
+### **Requisitos Não Funcionais**
+1. Inclusão Digital
+   1. Ser intuitivo e de fácil uso à professores de diversas idades;
+   1. Ser responsivo para não haver a necessidade de desenvolver um aplicativo logo no começo do projeto;
+### **Marcos**
+   1. Desenvolvimento Inicial
+Desenvolver e testar o projeto dentro de um ambiente mais controlado e de maior aceitação à erros. Em uma escola estadual, como o EE Ari da Franca por exemplo, possuem 16 turmas com, no mínimo, 40 alunos cada, e isto somente no turno da manhã. A distribuição de provas não pode dar errado de forma alguma, senão a credibilidade , que sustenta a possibilidade do sistema ser implementado para toda a escola (e outras), cairá consideravelmente, dificultando o marco II e o marco III.
+   1. Comercialização
+Ceder o serviço de forma gratuita às instituições públicas, se tornar conhecido e influente nesse meio e cobrar para instituições privadas e empresas.
+   1. Distribuição
+Plataforma Web.
+<br></br>
+
+***
 
 # **Ata: Entrevista - Contextualização**
 Quinta-feira, 28/02/2019
