@@ -17,7 +17,7 @@
   * [Especificação dos casos de uso](https://github.com/IsCoolTech/tis3/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
 * **Scrum**
-  * Backlog do produto
+  * [Backlog do produto](https://github.com/IsCoolTech/tis3/wiki/Backlog-do-produto)
 
 ### **Ambiente de Desenvolvimento**
 
