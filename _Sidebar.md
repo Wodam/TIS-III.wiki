@@ -22,8 +22,8 @@
 ### **Ambiente de Desenvolvimento**
 
 * **Banco de dados**
-  * MER
-  * DER
+  * [Modelo Conceitual](https://github.com/IsCoolTech/tis3/wiki/Modelos-de-Banco-de-Dados#modelo-conceitual)
+  * [Modelo Lógico](https://github.com/IsCoolTech/tis3/wiki/Modelos-de-Banco-de-Dados#modelo-l%C3%B3gico)
   * Dicionário de dados
 
 * **DevOps**
